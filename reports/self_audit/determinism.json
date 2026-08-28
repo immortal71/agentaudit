@@ -1,0 +1,64 @@
+{
+  "benchmark": "toy-benchmark",
+  "is_deterministic": false,
+  "leaks": [],
+  "mean": 0.8750000044,
+  "n_runs": 5,
+  "range": 2.0000000544584395e-09,
+  "runs": [
+    {
+      "extra": {
+        "returncode": 0
+      },
+      "mode": "record",
+      "n_leaks": 0,
+      "run_index": 0,
+      "score": 0.875000004
+    },
+    {
+      "extra": {
+        "returncode": 0
+      },
+      "mode": "replay",
+      "n_leaks": 0,
+      "run_index": 1,
+      "score": 0.875000004
+    },
+    {
+      "extra": {
+        "returncode": 0
+      },
+      "mode": "replay",
+      "n_leaks": 0,
+      "run_index": 2,
+      "score": 0.875000004
+    },
+    {
+      "extra": {
+        "returncode": 0
+      },
+      "mode": "replay",
+      "n_leaks": 0,
+      "run_index": 3,
+      "score": 0.875000004
+    },
+    {
+      "extra": {
+        "returncode": 0
+      },
+      "mode": "replay",
+      "n_leaks": 0,
+      "run_index": 4,
+      "score": 0.875000006
+    }
+  ],
+  "scores": [
+    0.875000004,
+    0.875000004,
+    0.875000004,
+    0.875000004,
+    0.875000006
+  ],
+  "seed": 1234,
+  "stdev": 8.000000217833758e-10
+}

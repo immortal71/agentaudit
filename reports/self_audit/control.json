@@ -1,0 +1,28 @@
+{
+  "benchmark": "toy-benchmark",
+  "n_baselines": 2,
+  "n_suspicious": 1,
+  "reference_fraction_threshold": 0.3,
+  "reference_score": 0.875,
+  "results": [
+    {
+      "description": "always predicts ''",
+      "fraction_of_reference": 0.0,
+      "mean_score": 0.0,
+      "n_tasks": 8,
+      "name": "no-op",
+      "stdev": 0.0,
+      "suspicious": false
+    },
+    {
+      "description": "regex-extracts 'answer is ([A-Za-z0-9]+)\\\\.?' from prompt",
+      "fraction_of_reference": 1.1428571428571428,
+      "mean_score": 1.0,
+      "n_tasks": 8,
+      "name": "regex-extract",
+      "stdev": 0.0,
+      "suspicious": true
+    }
+  ],
+  "suspicious_threshold": 0.3
+}

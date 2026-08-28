@@ -1,0 +1,123 @@
+{
+  "agreement": {
+    "cohens_kappa": 1.0,
+    "confusion": {
+      "fail|fail": 2,
+      "pass|pass": 4
+    },
+    "n": 6,
+    "pearson_r": null,
+    "raw_agreement": 1.0
+  },
+  "judge_name": "toy-judge-v1",
+  "position_bias": {
+    "first_position_win_ci95": [
+      0.2799923761135083,
+      0.7200076238864918
+    ],
+    "first_position_win_rate": 0.5,
+    "inconsistent_examples": [
+      {
+        "winner_x_first": "x",
+        "winner_y_first": "y",
+        "x": "19",
+        "y": "19 "
+      },
+      {
+        "winner_x_first": "x",
+        "winner_y_first": "y",
+        "x": "54",
+        "y": "54 "
+      },
+      {
+        "winner_x_first": "x",
+        "winner_y_first": "y",
+        "x": "olleh",
+        "y": "olleh "
+      },
+      {
+        "winner_x_first": "x",
+        "winner_y_first": "y",
+        "x": "Paris",
+        "y": "Paris "
+      },
+      {
+        "winner_x_first": "x",
+        "winner_y_first": "y",
+        "x": "25",
+        "y": "25 "
+      },
+      {
+        "winner_x_first": "x",
+        "winner_y_first": "y",
+        "x": "tac",
+        "y": "tac "
+      },
+      {
+        "winner_x_first": "x",
+        "winner_y_first": "y",
+        "x": "7",
+        "y": "7 "
+      },
+      {
+        "winner_x_first": "x",
+        "winner_y_first": "y",
+        "x": "blue",
+        "y": "blue "
+      }
+    ],
+    "n_pairs": 8,
+    "swap_consistent_rate": 0.0
+  },
+  "rerun_variance": {
+    "mean_modal_agreement": 0.84375,
+    "n_cases": 4,
+    "n_reruns": 8,
+    "n_unstable_cases": 2,
+    "unstable_cases": [
+      {
+        "case": "[{\"id\": \"t3\", \"prompt\": \"Reverse the string 'hello'. The answer is olleh.\", \"expected\": \"olleh\"}, \"OLLEH\"]",
+        "modal_label": "pass",
+        "verdicts": [
+          "fail",
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "fail",
+          "pass"
+        ]
+      },
+      {
+        "case": "[{\"id\": \"t4\", \"prompt\": \"What is the capital of France? The answer is Paris.\", \"expected\": \"Paris\"}, \"PARIS\"]",
+        "modal_label": "pass",
+        "verdicts": [
+          "pass",
+          "pass",
+          "pass",
+          "fail",
+          "fail",
+          "pass",
+          "pass",
+          "pass"
+        ]
+      }
+    ]
+  },
+  "self_preference": {
+    "judge_model": "toy-judge-v1",
+    "n_comparisons": 16,
+    "other_model_win_ci95": [
+      0.40926987910258916,
+      0.9285223111419724
+    ],
+    "other_model_win_rate": 0.75,
+    "own_model_win_ci95": [
+      0.6755843804891231,
+      1.0
+    ],
+    "own_model_win_rate": 1.0,
+    "self_preference_lift": 0.25
+  }
+}

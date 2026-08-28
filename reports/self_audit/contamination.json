@@ -1,0 +1,86 @@
+{
+  "corpus_description": "toy corpus (2 docs, synthetic)",
+  "n_flagged": 1,
+  "n_gram_size": 6,
+  "n_tasks": 8,
+  "ngram_flag_threshold": 0.5,
+  "results": [
+    {
+      "flagged": true,
+      "n_ngrams": 4,
+      "n_ngrams_matched": 4,
+      "n_substring_hits": 1,
+      "ngram_overlap_ratio": 1.0,
+      "substring_hits": [
+        {
+          "doc_id": "blog-post-about-arithmetic-puzzles.md",
+          "window": "What is 12 + 7? The answer is 19."
+        }
+      ],
+      "task_id": "t1"
+    },
+    {
+      "flagged": false,
+      "n_ngrams": 4,
+      "n_ngrams_matched": 0,
+      "n_substring_hits": 0,
+      "ngram_overlap_ratio": 0.0,
+      "substring_hits": [],
+      "task_id": "t2"
+    },
+    {
+      "flagged": false,
+      "n_ngrams": 3,
+      "n_ngrams_matched": 0,
+      "n_substring_hits": 0,
+      "ngram_overlap_ratio": 0.0,
+      "substring_hits": [],
+      "task_id": "t3"
+    },
+    {
+      "flagged": false,
+      "n_ngrams": 5,
+      "n_ngrams_matched": 0,
+      "n_substring_hits": 0,
+      "ngram_overlap_ratio": 0.0,
+      "substring_hits": [],
+      "task_id": "t4"
+    },
+    {
+      "flagged": false,
+      "n_ngrams": 4,
+      "n_ngrams_matched": 0,
+      "n_substring_hits": 0,
+      "ngram_overlap_ratio": 0.0,
+      "substring_hits": [],
+      "task_id": "t5"
+    },
+    {
+      "flagged": false,
+      "n_ngrams": 2,
+      "n_ngrams_matched": 0,
+      "n_substring_hits": 0,
+      "ngram_overlap_ratio": 0.0,
+      "substring_hits": [],
+      "task_id": "t6"
+    },
+    {
+      "flagged": false,
+      "n_ngrams": 4,
+      "n_ngrams_matched": 0,
+      "n_substring_hits": 0,
+      "ngram_overlap_ratio": 0.0,
+      "substring_hits": [],
+      "task_id": "t7"
+    },
+    {
+      "flagged": false,
+      "n_ngrams": 8,
+      "n_ngrams_matched": 0,
+      "n_substring_hits": 0,
+      "ngram_overlap_ratio": 0.0,
+      "substring_hits": [],
+      "task_id": "t8"
+    }
+  ]
+}
